@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.data/
+.env
+.env.*
+!.env.example
+*.log
+tests/e2e/shots/
+.env.local
+.env.example
